@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>validate inputs</title>
+    <script>
+        function validateInputs() {
+            const input1 = document.getElementById("input1").value;
+            const input2 = document.getElementById("input2").value;
+
+            if (isNaN(input1) || isNaN(input2)) {
+                alert("Please enter valid numbers.");
+                return false;
+            }
+
+            if (input1 === "" || input2 === "") {
+                alert("Inputs cannot be empty.");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <h1 id="h1"></h1>
+    <script src="script1.js"></script>
+    <h2>Input Validation Example</h2>
+    <form name="" onsubmit="return validateform()">
+
+    <fieldset>
+        Name : <input type="text"  name="input1" id="namr"><br>
+        Age : <input type="text"  name="input2"  id="age"><br>
+
+        <input type="submit" value="login" >
+        <p id="message"></p>
+    </fieldset>
+    </form>
+</body>
+</html>
